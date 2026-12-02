@@ -1,11 +1,6 @@
-[![Tokscale Stats](https://tokscale.ai/api/embed/gaoyang/svg?theme=light&template=graph&tokens=compact&cost=compact)](https://tokscale.ai/u/gaoyang)
+<p><a href="https://tokscale.ai/u/gaoyang"><img width="100%" src="https://tokscale.ai/api/embed/gaoyang/svg?theme=light&amp;template=graph&amp;tokens=compact&amp;cost=compact" alt="Tokscale Stats" /></a></p>
 
-<a href="https://github.com/gaoyang">
-  <img height=200 align="center" src="./profile/top-langs.svg" alt="Most Used Languages" />
-</a>
-<a href="https://github.com/gaoyang">
-  <img height=200 align="center" src="./profile/stats.svg" alt="GitHub Stats" />
-</a>
+<p><a href="https://github.com/gaoyang"><img width="45%" align="center" src="./profile/top-langs.svg" alt="Most Used Languages" /></a><a href="https://github.com/gaoyang"><img width="55%" align="center" src="./profile/stats.svg" alt="GitHub Stats" /></a></p>
 
 ---
 

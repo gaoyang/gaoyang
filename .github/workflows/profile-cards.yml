@@ -36,7 +36,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&theme=transparent&show_icons=true&role=OWNER,COLLABORATOR
+          options: username=${{ github.repository_owner }}&theme=transparent&show_icons=true&show=contributions&role=OWNER,COLLABORATOR
           path: profile/stats.svg
           token: ${{ github.token }}
           core_version: '2.3.1'
